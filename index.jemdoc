@@ -25,14 +25,25 @@ My research interests include image\/3D watermarking, LLM\/RAG safety, and inver
 
 == Publications \<a id=\"publications\"\>\</a\>
 {{<span class="publication-legend">(<span class="legend-mark">*</span> Equal contribution; <span class="legend-mark">&dagger;</span> Corresponding author.)</span>}}
+- FlyMark: Training-Free Invisible Watermarking of 3D Gaussian Splatting via a Fruit Fly Connectome\n
+  *Ziyuan Luo*, Haoliang Li, Renjie Wan\n
+  In /International Conference on Learning Representations (*ICLR*)/, 2027\n
+  [https://openreview.net/forum?id=W8BViO3wZp \[Paper\]]\&nbsp;\&nbsp;\&nbsp;[https://arxiv.org/abs/2610.11364 \[arXiv\]]
+
+- Task Conditions Tell More Than the Task: Dataset-Property Leakage and Private Release in World Action Models\n
+  Qi Song, *Ziyuan Luo*, Ka Chun Cheung, Simon See, Renjie Wan\n
+  In /International Conference on Learning Representations (*ICLR*)/, 2027\n
+  [https://openreview.net/forum?id=nLcAlGlnsN \[Paper\]]
+
 - Generating Multi-view Adversarial Examples for Visual Geometry Grounded Transformer\n
   Qi Song, *Ziyuan Luo*{{<span class="author-mark author-mark--corresponding">&dagger;</span>}}, Haoliang Han, Renjie Wan\n
   In /European Conference on Computer Vision (*ECCV*)/, Malmo, 2026\n
-  [https://github.com/qsong2001/mvap-g \[Code\]]
+  [https://arxiv.org/abs/2608.20748 \[Paper\]]\&nbsp;\&nbsp;\&nbsp;[https://github.com/qsong2001/mvap-g \[Code\]]
 
 - From Noise to Events: Conditional Diffusion for Event Data Augmentation\n
   Ruofei Wang, *Ziyuan Luo*, Peiqi Duan, Xiufeng Huang, Boxin Shi, Renjie Wan{{<span class="author-mark author-mark--corresponding">&dagger;</span>}}\n
   In /European Conference on Computer Vision (*ECCV*)/, Malmo, 2026\n
+  [https://link.springer.com/chapter/10.1007/978-3-032-37035-8_1 \[Paper\]]
 
 - Adversarially Robust Multimedia Watermarking via Data-Centric Optimization\n
   *Ziyuan Luo*, Qi Song, Haoliang Li, Anderson Rocha, Renjie Wan{{<span class="author-mark author-mark--corresponding">&dagger;</span>}}\n
@@ -119,6 +130,7 @@ My research interests include image\/3D watermarking, LLM\/RAG safety, and inver
   /IEEE Transactions on Fuzzy Systems (*IEEE TFS*)/, 2020\n
   [https://ieeexplore.ieee.org/abstract/document/8767928 \[Paper\]]
 == Honors & Awards \<a id=\"honors&awards\"\>\</a\>
+- [https://gs.hkbu.edu.hk/page/detail/4249 Outstanding PhD Thesis Award (Science Stream)], HKBU (2026; one of two recipients university-wide)
 - [https://www.comp.hkbu.edu.hk/v1/?page=std_ach&id=250 RGC Junior Research Fellow Scheme (JRFS)], HKBU (2026)
 - Gold Reviewer Award, ICML (2026)
 - [https://gs.hkbu.edu.hk/page/detail/3901 2nd Runner-Up, The Madam Kwok Chung Bo Fun PhD Student Research Excellence Awards], HKBU (2025/26)
